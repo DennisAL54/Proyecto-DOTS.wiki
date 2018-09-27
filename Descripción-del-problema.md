@@ -1,0 +1,2 @@
+Es necesario hacer una juego multijugador (dots) en el cual los jugadores usarán un cliente, el cual servirá únicamente como interfaz gráfica, para comunicarse con un servidor el cual manejara toda la lógica y envía la información a los usuarios para que estos puedan interactuar con el juego. Dado que el juego es únicamente para dos personas también es necesario administrar los jugadores que quieran jugar en una cola para que cuando los dos jugadores actuales terminen, los dos primeros en entrar a la lista de espera sean los primeros poder entrar al juego.
+
