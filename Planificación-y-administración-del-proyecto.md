@@ -10,3 +10,35 @@
 
 ## User Stories en tareas:
 
+### Como jugador deseo poder entrar en la cola de espera
+* Pedir Datos
+* Meter en la cola
+### Como jugador deseo poder conectarme con otro jugador
+* Revisar la cola
+* Tomar jugador siguiente
+* Registrar su IP
+* Comenzar juego
+### Como jugador deseo poder trazar una linea
+* Mostrar tablero
+* Recibir actualización.
+* Detectar Click
+* Dibujar linea
+* Bloquear posiciones
+* Checkear por figura
+* Enviar posiciones
+### Como jugador deseo poder formar diferentes figuras mediante la combinación de mis lineas y de las de mi oponente
+* Checkear por figura
+* Rellenar espacio
+* Enviar
+### Como jugador deseo ganar puntos por la formación de figuras
+* Checkear por figura
+* Sumar un punto
+* Enviar
+### Como jugador deseo poder ganar o perder el juego cuando el área de juego se complete
+* Checkear lista de movimientos
+* Finalizar Juego
+* Enviar mensaje a jugador
+### Como jugador deseo poder abandonar la partida una vez terminado el juego
+* Checkear fin
+* Eliminar datos
+* Checkear cola de jugadores
