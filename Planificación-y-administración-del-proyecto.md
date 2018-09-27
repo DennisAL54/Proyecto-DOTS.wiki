@@ -42,3 +42,29 @@
 * Checkear fin
 * Eliminar datos
 * Checkear cola de jugadores
+## Asignacion de tareas
+### Bryan Barquero
+* Mostrar tablero
+* Recibir actualización.
+* Detectar Click
+* Dibujar linea
+* Bloquear posiciones
+* Checkear por figura
+* Rellenar espacio
+### Dennis Jiménez
+* Pedir Datos
+* Meter en la cola
+* Revisar la cola
+* Tomar jugador siguiente
+* Registrar su IP
+* Sumar un punto
+* Eliminar datos
+### Roy Chavarria
+* Comenzar juego
+* Checkear lista de movimientos
+* Enviar mensaje a jugador
+* Revisar la cola
+* Recibir actualización.
+* Finalizar juego
+* Enviar datos
+
