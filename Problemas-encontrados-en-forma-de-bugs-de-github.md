@@ -1,1 +1,1 @@
-.
+* No se logro hacer que funcionaran las líneas diagonales
