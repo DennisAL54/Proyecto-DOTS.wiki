@@ -1,12 +1,14 @@
 ## User Stories:
-
+* Como programador quiero tener un servidor que maneje el juego
 * Como jugador deseo poder entrar en la cola de espera
 * Como jugador deseo poder conectarme con otro jugador
+* Como programador deseo cuando haya 2 jugadores listos comience el juego
 * Como jugador deseo poder trazar una linea
 * Como jugador deseo poder formar diferentes figuras mediante la combinación de mis lineas y de las de mi oponente
 * Como jugador deseo ganar puntos por la formación de figuras
 * Como jugador deseo poder ganar o perder el juego cuando el área de juego se complete
 * Como jugador deseo poder abandonar la partida una vez terminado el juego
+
 
 ## User Stories en tareas:
 
