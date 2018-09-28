@@ -68,3 +68,6 @@
 * Finalizar juego
 * Enviar datos
 
+## Distribución de historias de usuario por criticalidad
+
+![](https://github.com/DennisAL54/Proyecto-DOTS/blob/master/Diagrama%20criticalidad.jpg)
