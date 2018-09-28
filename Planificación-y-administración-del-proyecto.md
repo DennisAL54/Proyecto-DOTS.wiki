@@ -12,6 +12,10 @@
 
 ## User Stories en tareas:
 
+### Como programador quiero crear un servidor central que reciba las órdenes
+* Iniciar servidor
+* Enviar datos 
+* Recibir datos
 ### Como jugador deseo poder entrar en la cola de espera
 * Pedir Datos
 * Meter en la cola
@@ -20,7 +24,7 @@
 * Tomar jugador siguiente
 * Registrar su IP
 * Comenzar juego
-### Como jugador deseo poder trazar una linea
+### Como jugador deseo poder trazar una línea
 * Mostrar tablero
 * Recibir actualización.
 * Detectar Click
@@ -44,8 +48,14 @@
 * Checkear fin
 * Eliminar datos
 * Checkear cola de jugadores
+### Como programador deseo que una vez que se termine la partida ingresar dos jugadores nuevos de la cola
+* Revisar la cola
+* Tomar jugador siguiente
+* Registrar su IP
+* Comenzar juego
 ## Asignacion de tareas
 ### Bryan Barquero
+* Iniciar servidor
 * Mostrar tablero
 * Recibir actualización.
 * Detectar Click
@@ -57,6 +67,7 @@
 * Pedir Datos
 * Meter en la cola
 * Revisar la cola
+* Recibir datos
 * Tomar jugador siguiente
 * Registrar su IP
 * Sumar un punto
